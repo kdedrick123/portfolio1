@@ -1,0 +1,8 @@
+site_name: MEGR 2156 Engineering Portfolio
+
+nav:
+  - Home: index.md
+  - A1 - Create Portfolio: a1.md
+
+theme:
+  name: material
